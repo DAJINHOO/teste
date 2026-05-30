@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Academia Militar Imperial de Sinegard </title>
+    <link rel="stylesheet" href="styles/styles.css">
+</head>
+<body>
+
+<header>
+
+
+  <div>
+    <a href="index.html" >
+      <img src="imagens/logo-sem-fundo.png" alt="LOGO DA Instituição" class="logo">
+      <h1>Academia Militar Imperial de Sinegard</h1>
+      <h4>A forja dos escolhidos</h4>
+    </a>
+
+    <!-- menu navegavel entre as paginas interna -->
+    <nav class="menu-navegacao">
+      <ul>
+        <li><a href="index.html">Início</a></li>
+        <li><a href="sobre.html">Sobre</a></li>
+        <li><a href="cursos.html">Cursos</a></li>
+        <li><a href="contatos.html">Contatos</a></li>
+      </ul>
+    </nav>
+  </div>
+
+</header>
+
+    <main>
+        <section>
+        <h1>Fale conosco</h1>
+        <p>Envie sua mensagem, dúvida ou sugestão. Responderemos em até 24h úteis.</p>
+
+        <!-- Formulário de contato -->
+        <form action="#" method="post">
+            <div>
+                <label for="nome">Nome completo:</label><br>
+                <input type="text" id="nome" name="nome" required>
+            </div>
+            <div>
+                <label for="email">E-mail:</label><br>
+                <input type="email" id="email" name="email" required>
+            </div>
+            <div>
+                <label for="telefone">Telefone (opcional):</label><br>
+                <input type="tel" id="telefone" name="telefone">
+            </div>
+            <div>
+                <label for="selected"> Qual tipo de contato</label>
+                <select name="select">
+                    <option value="valor1" selected>Quero me inscrever</option>
+                    <option value="valor2" >Tenho duvida</option>
+                    <option value="valor3">Outro</option>
+                </select>
+
+            </div>
+
+            <div>
+                <label for="mensagem">Insira sua mensagem</label><br>
+                <textarea id="mensagem" name="mensagem" rows="5" required minlength="20"></textarea>
+            </div>
+
+            <div class="checkbox-group">
+                <label>
+                    <input type="checkbox" name="aceitar_privacidade" value="Privacidade">
+                        Li e aceito a Política de Privacidade
+                </label>
+
+            </div>
+            <div class="botao_submit">
+            <button type="submit">Enviar mensagem</button>
+            </div>
+        </form>
+        </section>
+
+        <section>
+        <img src="imagens/mapa.png" usemap="mapa" alt="Imagem mapa" class="mapa">
+        <map name="mapa" id="mapa">
+        </map>
+        </section>
+    </main>
+
+    <footer>
+        <div>
+            <h4>Contato</h4>
+            <address>
+                IMPERIO NIKAN<br>
+                SEM NUMEROS DISPONIVEIS - AINDA <br>
+                <a href="contatos.html">Academia Militar Imperial de Sinegard</a>
+            </address>
+            <p>&copy; 2026 Academia Militar Imperial de Sinegard. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
